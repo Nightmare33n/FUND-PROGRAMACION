@@ -1,0 +1,31 @@
+{
+  "name": "proyecto-final-unit2",
+  "version": "1.0.0",
+  "description": "Proyecto Final - Fundamentos de Programación con JavaFX + React + TailwindCSS",
+  "author": "Andre Aguirre",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "clean": "node scripts/clean.js",
+    "clean:frontend": "cd frontend && npm run clean || echo 'No clean script in frontend'",
+    "clean:backend": "node -e \"require('child_process').execSync(process.platform === 'win32' ? 'mvnw.cmd clean' : './mvnw clean', {stdio: 'inherit'})\"",
+    "install:all": "npm install && cd frontend && npm install",
+    "build": "node scripts/build.js",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "node -e \"require('child_process').execSync(process.platform === 'win32' ? 'mvnw.cmd package -DskipTests' : './mvnw package -DskipTests', {stdio: 'inherit'})\"",
+    "rebuild": "npm run clean && npm run build",
+    "start": "java -jar target/ProyectoFinal-1.0-SNAPSHOT-launcher.jar",
+    "dev": "cd frontend && npm run dev",
+    "exe": "node scripts/create-exe.js",
+    "package": "node -e \"require('child_process').execSync(process.platform === 'win32' ? 'mvnw.cmd clean package' : './mvnw clean package', {stdio: 'inherit'})\"",
+    "help": "node scripts/help.js"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.5",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,94 @@
+╔════════════════════════════════════════════════════════════════╗
+║  PROYECTO FINAL - FUNDAMENTOS DE PROGRAMACION                  ║
+║  Como Ejecutar la Aplicacion                                   ║
+╚════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────┐
+│ FORMA 1: EJECUTABLE DE WINDOWS (.EXE) - RECOMENDADO           │
+└────────────────────────────────────────────────────────────────┘
+
+  1. Ejecuta: crear-ejecutable.bat
+
+  2. Se creara: distributable\ProyectoFinal-1.0.exe
+
+  3. Doble clic en el .exe para instalar
+
+  4. NO requiere Java instalado - Todo incluido!
+
+┌────────────────────────────────────────────────────────────────┐
+│ FORMA 2: USANDO EL SCRIPT JAR                                 │
+└────────────────────────────────────────────────────────────────┘
+
+  1. Haz doble clic en:  ejecutar.bat
+
+  2. La aplicacion se abrira automaticamente
+
+  3. Requiere Java 17+ instalado
+
+┌────────────────────────────────────────────────────────────────┐
+│ FORMA 3: DESDE LA TERMINAL                                     │
+└────────────────────────────────────────────────────────────────┘
+
+  1. Abre CMD o PowerShell
+
+  2. Navega a la carpeta del proyecto
+
+  3. Ejecuta:
+     java -jar target\ProyectoFinal-1.0-SNAPSHOT-launcher.jar
+
+┌────────────────────────────────────────────────────────────────┐
+│ CREDENCIALES DE ACCESO                                         │
+└────────────────────────────────────────────────────────────────┘
+
+  Usuario:     usuario
+  Contraseña:  123
+
+┌────────────────────────────────────────────────────────────────┐
+│ REQUISITOS                                                      │
+└────────────────────────────────────────────────────────────────┘
+
+  ✓ Java 17 o superior
+    - Verifica con: java -version
+    - Descarga: https://www.oracle.com/java/technologies/downloads/
+
+┌────────────────────────────────────────────────────────────────┐
+│ RECOMPILAR (Solo si modificas el codigo)                      │
+└────────────────────────────────────────────────────────────────┘
+
+  1. Ejecuta: mvn clean package
+
+  2. Luego: ejecutar.bat
+
+┌────────────────────────────────────────────────────────────────┐
+│ ARCHIVOS IMPORTANTES                                           │
+└────────────────────────────────────────────────────────────────┘
+
+  ejecutar.bat                                  - Script de ejecucion
+  target\ProyectoFinal-1.0-SNAPSHOT-launcher.jar - Ejecutable (40 MB)
+  INSTRUCCIONES_EJECUTABLE.md                  - Documentacion completa
+
+┌────────────────────────────────────────────────────────────────┐
+│ DISTRIBUCION                                                    │
+└────────────────────────────────────────────────────────────────┘
+
+  OPCION 1 - EJECUTABLE WINDOWS (Recomendado):
+  1. Crea el .exe con: crear-ejecutable.bat
+  2. Comparte: distributable\ProyectoFinal-1.0.exe
+  3. Los usuarios NO necesitan Java - Todo incluido!
+
+  OPCION 2 - JAR PORTABLE:
+  1. Comparte: target\ProyectoFinal-1.0-SNAPSHOT-launcher.jar
+  2. El receptor necesita Java 17+ instalado
+
+┌────────────────────────────────────────────────────────────────┐
+│ NOTAS                                                           │
+└────────────────────────────────────────────────────────────────┘
+
+  • El JAR incluye TODO (frontend React + backend Java)
+  • NO requiere servidor web externo
+  • Es PORTABLE entre sistemas con Java 17+
+  • La advertencia de JavaFX al iniciar es NORMAL y no afecta
+
+════════════════════════════════════════════════════════════════
+
+¿Problemas? Lee: INSTRUCCIONES_EJECUTABLE.md
